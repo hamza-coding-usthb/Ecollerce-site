@@ -3,6 +3,7 @@
 /node_modules/
 /admin/vendor/
 /assets/
+/lib/
 
 # Configuration files
 # Create a config.php for your credentials and add it here.
