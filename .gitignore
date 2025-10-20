@@ -1,0 +1,39 @@
+# Dependencies
+/vendor/
+/node_modules/
+/admin/vendor/
+/assets/
+
+# Configuration files
+# Create a config.php for your credentials and add it here.
+# Keep a config.example.php in the repository.
+config.php
+
+# User Uploads
+# A directory for user-uploaded files like prescriptions
+/uploads/
+
+# Log files
+*.log
+/logs/
+
+# IDE & Editor directories
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/dist/
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+npm-debug.log
+yarn-error.log
