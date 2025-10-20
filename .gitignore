@@ -2,9 +2,7 @@
 /vendor/
 /node_modules/
 /admin/vendor/
-/assets/
 /lib/
-
 # Configuration files
 # Create a config.php for your credentials and add it here.
 # Keep a config.example.php in the repository.
@@ -12,7 +10,8 @@ config.php
 
 # User Uploads
 # A directory for user-uploaded files like prescriptions
-/uploads/
+assets/images/ecomproject/
+assets/images/lunettes/
 
 # Log files
 *.log
